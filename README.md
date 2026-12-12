@@ -102,6 +102,11 @@ employee_management_using_sql/
 - **Database:** PostgreSQL
 - **Interface:** pgAdmin
 
+ 
+## Conclusion
+
+This project uses PostgreSQL to analyze employee, department, salary and attendance data across six business questions. **IT has the largest share of payroll (39%) but recorded 50% attendance**, while HR and Sales recorded full attendance. The findings can support salary budgeting and attendance monitoring, though the small sample (6 employees, 2 days) means they are not long-term trends.
+
 ## AUTHOUR
 
 -**PRIYADHARSHINI M**
